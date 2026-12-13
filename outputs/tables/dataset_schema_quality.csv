@@ -1,0 +1,9 @@
+column,dtype,non_null_count,missing_count,n_unique
+N,int64,2200,0,137
+P,int64,2200,0,117
+K,int64,2200,0,73
+temperature,float64,2200,0,2200
+humidity,float64,2200,0,2200
+ph,float64,2200,0,2200
+rainfall,float64,2200,0,2200
+label,str,2200,0,22

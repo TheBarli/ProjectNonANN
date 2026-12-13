@@ -1,0 +1,8 @@
+feature,importance,importance_pct
+humidity,0.223395,22.34
+K,0.199342,19.93
+rainfall,0.180172,18.02
+N,0.153725,15.37
+P,0.151227,15.12
+temperature,0.061183,6.12
+ph,0.030956,3.1

@@ -1,0 +1,39 @@
+{
+  "n_rows": 2200,
+  "n_cols": 8,
+  "columns": [
+    "N",
+    "P",
+    "K",
+    "temperature",
+    "humidity",
+    "ph",
+    "rainfall",
+    "label"
+  ],
+  "dtypes": {
+    "N": "int64",
+    "P": "int64",
+    "K": "int64",
+    "temperature": "float64",
+    "humidity": "float64",
+    "ph": "float64",
+    "rainfall": "float64",
+    "label": "str"
+  },
+  "total_missing": 0,
+  "missing_per_col": {
+    "N": 0,
+    "P": 0,
+    "K": 0,
+    "temperature": 0,
+    "humidity": 0,
+    "ph": 0,
+    "rainfall": 0,
+    "label": 0
+  },
+  "duplicate_rows": 0,
+  "n_classes": 22,
+  "min_class_count": 100,
+  "max_class_count": 100
+}

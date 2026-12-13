@@ -1,0 +1,5 @@
+metric,macro,weighted,macro_pct,weighted_pct
+Accuracy,0.995455,0.995455,99.55,99.55
+Precision,0.995671,0.995671,99.57,99.57
+Recall,0.995455,0.995455,99.55,99.55
+F1-score,0.995452,0.995452,99.55,99.55

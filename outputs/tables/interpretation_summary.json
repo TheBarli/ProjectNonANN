@@ -1,0 +1,49 @@
+{
+  "best_model": "Random Forest",
+  "impurity_model_source": "Random Forest",
+  "top_permutation_features": [
+    {
+      "feature": "humidity",
+      "importance_mean": 0.302273,
+      "importance_std": 0.015909
+    },
+    {
+      "feature": "N",
+      "importance_mean": 0.241212,
+      "importance_std": 0.020976
+    },
+    {
+      "feature": "K",
+      "importance_mean": 0.198636,
+      "importance_std": 0.014536
+    }
+  ],
+  "top_impurity_features": [
+    {
+      "feature": "humidity",
+      "importance": 0.223395,
+      "importance_pct": 22.34
+    },
+    {
+      "feature": "K",
+      "importance": 0.199342,
+      "importance_pct": 19.93
+    },
+    {
+      "feature": "rainfall",
+      "importance": 0.180172,
+      "importance_pct": 18.02
+    }
+  ],
+  "most_critical_single_drop": {
+    "scenario": "Tanpa rainfall",
+    "n_features": 6,
+    "cv_accuracy_mean": 0.965909,
+    "cv_accuracy_std": 0.011884,
+    "cv_drop": 0.030682,
+    "test_accuracy": 0.970455,
+    "test_drop": 0.025,
+    "test_drop_pct_pts": 2.5
+  },
+  "tree_depth3_train_accuracy": 0.227273
+}
